@@ -22,14 +22,13 @@ Put two images into assets/ (1280 x 720), change the names and links, then delet
 </table>
 -->
 
-## design-radar
+## My tools
 
-[design-radar](https://github.com/whoismoonchek/design-radar) is my family of free tools for designers.
+Free tools for designers. I came up with them for myself and then made them usable for everyone.
 
 | | Tool | What it does |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/design-jobs-radar.png" width="40" alt=""> | **[design-jobs-radar](https://github.com/whoismoonchek/design-jobs-radar)** | Telegram bot: fresh graphic design jobs in Poland, compared with your skills |
-| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/design-trends-radar.png" width="40" alt=""> | **[design-trends-radar](https://github.com/whoismoonchek/design-trends-radar)** | Telegram bot: the design week in one message |
-| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/clienttime.png" width="40" alt=""> | **[clienttime](https://github.com/whoismoonchek/clienttime)** | Windows app: what time it is for each of your clients |
-| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/dayflow.png" width="40" alt=""> | **[dayflow](https://github.com/whoismoonchek/dayflow)** | Windows app: a calm calendar for daily tasks |
-| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/chat-folders-for-gemini.png" width="40" alt=""> | **[chat-folders-for-gemini](https://github.com/whoismoonchek/chat-folders-for-gemini)** | Firefox extension: folders in the Gemini sidebar |
+| <img src="assets/icons/design-jobs-radar.png" width="40" alt=""> | **[design-jobs-radar](https://github.com/whoismoonchek/design-jobs-radar)** | Telegram bot: fresh graphic design jobs in Poland, compared with your skills |
+| <img src="assets/icons/design-trends-radar.png" width="40" alt=""> | **[design-trends-radar](https://github.com/whoismoonchek/design-trends-radar)** | Telegram bot: the design week in one message |
+| <img src="assets/icons/clienttime.png" width="40" alt=""> | **[clienttime](https://github.com/whoismoonchek/clienttime)** | Windows app: what time it is for each of your clients |
+| <img src="assets/icons/chat-folders-for-gemini.png" width="40" alt=""> | **[chat-folders-for-gemini](https://github.com/whoismoonchek/chat-folders-for-gemini)** | Firefox extension: folders in the Gemini sidebar |
