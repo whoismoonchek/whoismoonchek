@@ -1,9 +1,6 @@
 ![whoismoon? graphic designer. thumbnails, covers and small tools for designers.](assets/banner.svg)
 
-<a href="https://www.behance.net/whoismoon"><img src="assets/btn-behance.svg" alt="Portfolio"></a>
-<a href="https://t.me/m00chko"><img src="assets/btn-telegram.svg" alt="Telegram"></a>
-<a href="https://www.instagram.com/whoismoon.n"><img src="assets/btn-instagram.svg" alt="Instagram"></a>
-<a href="https://linktr.ee/whoismoon"><img src="assets/btn-links.svg" alt="All links"></a>
+<a href="https://www.behance.net/whoismoon"><picture><source media="(max-width: 600px)" srcset="assets/btn-behance-small.svg"><img src="assets/btn-behance.svg" width="25%" alt="Portfolio"></picture></a><a href="https://t.me/m00chko"><picture><source media="(max-width: 600px)" srcset="assets/btn-telegram-small.svg"><img src="assets/btn-telegram.svg" width="25%" alt="Telegram"></picture></a><a href="https://www.instagram.com/whoismoon.n"><picture><source media="(max-width: 600px)" srcset="assets/btn-instagram-small.svg"><img src="assets/btn-instagram.svg" width="25%" alt="Instagram"></picture></a><a href="https://linktr.ee/whoismoon"><picture><source media="(max-width: 600px)" srcset="assets/btn-links-small.svg"><img src="assets/btn-links.svg" width="25%" alt="All links"></picture></a>
 
 I'm a freelance graphic designer. Since 2023 I've been working with creators from different countries: social media graphics, posters, channel design and thumbnails.
 
@@ -26,9 +23,19 @@ Put two images into assets/ (1280 x 720), change the names and links, then delet
 
 Free tools for designers. I came up with them for myself and then made them usable for everyone.
 
-| | Tool | What it does |
-|---|---|---|
-| <img src="assets/icons/design-jobs-radar.png" width="40" alt=""> | **[design-jobs-radar](https://github.com/whoismoonchek/design-jobs-radar)** | Telegram bot: fresh graphic design jobs in Poland, compared with your skills |
-| <img src="assets/icons/design-trends-radar.png" width="40" alt=""> | **[design-trends-radar](https://github.com/whoismoonchek/design-trends-radar)** | Telegram bot: the design week in one message |
-| <img src="assets/icons/clienttime.png" width="40" alt=""> | **[clienttime](https://github.com/whoismoonchek/clienttime)** | Windows app: what time it is for each of your clients |
-| <img src="assets/icons/chat-folders-for-gemini.png" width="40" alt=""> | **[chat-folders-for-gemini](https://github.com/whoismoonchek/chat-folders-for-gemini)** | Firefox extension: folders in the Gemini sidebar |
+<table>
+<tr><th width="7%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th width="28%">Tool</th><th width="65%">What it does</th></tr>
+<tr><td><img src="assets/icons/design-jobs-radar.png" width="40" alt=""></td><td><b><a href="https://github.com/whoismoonchek/design-jobs-radar">design-jobs-radar</a></b></td><td>Telegram bot: fresh graphic design jobs in Poland, compared with your skills</td></tr>
+<tr><td><img src="assets/icons/design-trends-radar.png" width="40" alt=""></td><td><b><a href="https://github.com/whoismoonchek/design-trends-radar">design-trends-radar</a></b></td><td>Telegram bot: the design week in one message</td></tr>
+<tr><td><img src="assets/icons/design-channel-finder.png" width="40" alt=""></td><td><b><a href="https://github.com/whoismoonchek/design-channel-finder">design-channel-finder</a></b></td><td>Windows app: YouTube channels that may need a designer, with emails</td></tr>
+<tr><td><img src="assets/icons/clienttime.png" width="40" alt=""></td><td><b><a href="https://github.com/whoismoonchek/clienttime">clienttime</a></b></td><td>Windows app: what time it is for each of your clients</td></tr>
+</table>
+
+## Other
+
+Not about design, but handy.
+
+<table>
+<tr><th width="7%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th width="28%">Tool</th><th width="65%">What it does</th></tr>
+<tr><td><img src="assets/icons/chat-folders-for-gemini.png" width="40" alt=""></td><td><b><a href="https://github.com/whoismoonchek/chat-folders-for-gemini">chat-folders-for-gemini</a></b></td><td>Firefox extension: folders in the Gemini sidebar</td></tr>
+</table>
