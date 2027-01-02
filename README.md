@@ -1,4 +1,4 @@
-![whoismoon? graphic designer. thumbnails, covers and small tools for designers.](assets/banner.svg)
+![whoismoon? graphic designer](assets/banner.webp)
 
 <a href="https://www.behance.net/whoismoon"><picture><source media="(max-width: 600px)" srcset="assets/nav/portfolio-small.svg"><img src="assets/nav/portfolio.svg" width="25%" alt="Portfolio"></picture></a><a href="https://t.me/m00chko"><picture><source media="(max-width: 600px)" srcset="assets/nav/telegram-small.svg"><img src="assets/nav/telegram.svg" width="25%" alt="Telegram"></picture></a><a href="https://www.instagram.com/whoismoon.n"><picture><source media="(max-width: 600px)" srcset="assets/nav/instagram-small.svg"><img src="assets/nav/instagram.svg" width="25%" alt="Instagram"></picture></a><a href="https://linktr.ee/whoismoon"><picture><source media="(max-width: 600px)" srcset="assets/nav/links-small.svg"><img src="assets/nav/links.svg" width="25%" alt="All links"></picture></a>
 
